@@ -1,0 +1,17 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./frontend" },
+    { "path": "./backend" }
+  ],
+  "compilerOptions": {
+    "skipLibCheck": true
+  },
+  "exclude": [
+    "src",
+    "**/src/**",
+    "node_modules",
+    "dist",
+    "build"
+  ]
+}
